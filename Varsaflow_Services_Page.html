@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varsaflow Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
+body{background:#07111f;color:#fff}
+nav{position:sticky;top:0;background:rgba(8,17,31,.85);backdrop-filter:blur(15px);padding:18px 7%;display:flex;justify-content:space-between}
+nav a{color:#fff;text-decoration:none;margin-left:24px}
+.hero{padding:90px 7%;text-align:center;background:radial-gradient(circle at top,#16386f,#07111f)}
+.hero h1{font-size:60px;max-width:900px;margin:auto}
+.hero p{max-width:850px;margin:24px auto;color:#b9c8e6;font-size:20px}
+.btn{display:inline-block;padding:16px 34px;border-radius:14px;background:linear-gradient(135deg,#2d7fff,#00d8ff);color:#fff;text-decoration:none;font-weight:700;margin:10px}
+.section{padding:90px 7%}
+h2{text-align:center;font-size:44px;margin-bottom:50px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:28px}
+.card{background:linear-gradient(145deg,#121d31,#0c1525);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:30px;transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.badge{display:inline-block;background:#174b83;color:#8ddcff;padding:8px 14px;border-radius:999px;font-size:12px;font-weight:700}
+.price{font-size:42px;font-weight:800;margin:18px 0}
+small{color:#9db6d8}
+ul{margin:20px 0 25px 18px;color:#dbe8ff}
+li{margin:10px 0}
+.stats{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.08);padding-top:18px;color:#86d4ff;font-weight:700}
+.compare{width:100%;border-collapse:collapse}
+.compare th,.compare td{padding:16px;border:1px solid rgba(255,255,255,.08);text-align:center}
+.compare th{background:#13213a}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.box{background:#111d31;padding:28px;border-radius:20px}
+input[type=range]{width:100%}
+footer{text-align:center;padding:50px;color:#91a8ca}
+</style>
+</head>
+<body>
+
+<nav>
+<div><strong>Varsaflow.ai</strong></div>
+<div>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Pricing</a>
+<a href="#">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Choose Your AI Department</h1>
+<p>Deploy complete AI departments or individual AI employees for your Shopify business. Transparent pricing. Fast deployment. Measurable ROI.</p>
+<a class="btn">Book Strategy Call</a>
+<a class="btn">Start Free AI Audit</a>
+</section>
+
+<section class="section">
+<h2>Complete AI Departments</h2>
+<div class="grid">
+
+<div class="card">
+<span class="badge">BEST SELLER</span>
+<h3 style="margin-top:18px">Marketing Department</h3>
+<div class="price">$799 <small>/month</small></div>
+<ul>
+<li>AI Content Creator</li>
+<li>AI Ads Manager</li>
+<li>Email Marketing</li>
+<li>SEO Optimization</li>
+<li>Analytics Dashboard</li>
+<li>40+ Automations</li>
+</ul>
+<div class="stats"><span>+35% Revenue</span><span>120 hrs saved</span></div>
+<p style="margin-top:20px"><a class="btn">Choose Plan</a></p>
+</div>
+
+<div class="card">
+<span class="badge">POPULAR</span>
+<h3 style="margin-top:18px">Sales Department</h3>
+<div class="price">$699 <small>/month</small></div>
+<ul>
+<li>Lead Qualification</li>
+<li>AI Sales Agent</li>
+<li>Follow-ups</li>
+<li>CRM Automation</li>
+<li>Pipeline Reports</li>
+<li>Appointment Booking</li>
+</ul>
+<div class="stats"><span>+28% Conversions</span><span>90 hrs saved</span></div>
+<p style="margin-top:20px"><a class="btn">Choose Plan</a></p>
+</div>
+
+<div class="card">
+<span class="badge">ENTERPRISE</span>
+<h3 style="margin-top:18px">Customer Support</h3>
+<div class="price">$599 <small>/month</small></div>
+<ul>
+<li>24/7 AI Chat</li>
+<li>Voice Agent</li>
+<li>Order Tracking</li>
+<li>Refund Automation</li>
+<li>Knowledge Base</li>
+<li>Multi-language</li>
+</ul>
+<div class="stats"><span>95% Faster Replies</span><span>24/7 Support</span></div>
+<p style="margin-top:20px"><a class="btn">Choose Plan</a></p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Individual AI Employees</h2>
+<div class="grid">
+<div class="card"><h3>AI Receptionist</h3><div class="price">$99</div><p>24/7 voice answering, booking & CRM.</p></div>
+<div class="card"><h3>AI Email Marketer</h3><div class="price">$79</div><p>Campaigns, segmentation & analytics.</p></div>
+<div class="card"><h3>AI Shopify Assistant</h3><div class="price">$129</div><p>Catalog, inventory & order management.</p></div>
+<div class="card"><h3>AI Analytics Agent</h3><div class="price">$99</div><p>Business insights and KPI reporting.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Compare Plans</h2>
+<table class="compare">
+<tr><th>Feature</th><th>Starter</th><th>Growth</th><th>Enterprise</th></tr>
+<tr><td>AI Employees</td><td>3</td><td>10</td><td>Unlimited</td></tr>
+<tr><td>Automations</td><td>20</td><td>75</td><td>Unlimited</td></tr>
+<tr><td>Support</td><td>Email</td><td>Priority</td><td>Dedicated</td></tr>
+<tr><td>Custom Integrations</td><td>—</td><td>✓</td><td>✓</td></tr>
+<tr><td>Monthly Reviews</td><td>✓</td><td>✓</td><td>Weekly</td></tr>
+</table>
+</section>
+
+<section class="section">
+<h2>ROI Calculator</h2>
+<div class="calc">
+<div class="box"><h3>Monthly Revenue</h3><input type="range"></div>
+<div class="box"><h3>Employees</h3><input type="range"></div>
+<div class="box"><h3>Estimated Savings</h3><h1>$8,900/mo</h1><p>≈210 hours saved monthly</p></div>
+</div>
+</section>
+
+<section class="hero">
+<h2>Need a Custom AI Department?</h2>
+<p>We'll design an AI system specifically for your Shopify business.</p>
+<a class="btn">Request Custom Solution</a>
+</section>
+
+<footer>© 2026 Varsaflow.ai • AI Infrastructure for Shopify Businesses</footer>
+
+</body>
+</html>
